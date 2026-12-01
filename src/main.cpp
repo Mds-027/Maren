@@ -84,11 +84,7 @@ int main(int argc, const char **argv) {
 	memset(argVal, 0, sizeof(argVal));
 
 	#pragma region argument
-	/* if (1 >= argc) {
-		printf("you must use argument! : %d", argc);
-		exit(1);
-	}
-	else  */ if (1 < argc) {
+	if (1 < argc) {
 		for (uint8_t i = ARRAY_SIZE(m_argProg); i--;) {
 			for (decltype(argc) j = argc; 1 < j--;) {
 				if (0 == strncmp(argv[j], m_argProg[i], strlen(m_argProg[i]))) {
@@ -100,16 +96,12 @@ int main(int argc, const char **argv) {
 					strcpy_s(argVal[i], strlen(argv[j] + strlen(m_argProg[i]) + 2) + 2, argv[j] + strlen(m_argProg[i]) + 1);
 				}
 			}
-			/* if (nullptr == argVal[i]) {
-				printf("you must add \'%s\'", m_argProg[i]);
-				exit(1);
-			} */
 			printf("you add in \'%s\' this : \'%s\'\n", m_argProg[i], argVal[i]);
 		}
 	}
 
 	if (nullptr == argVal[m_argProgIndex::pathBuild]) {
-		const char defaultBuildPath[] = "./build.mrb";
+		const char defaultBuildPath[] = "./build.mrnb";
 		argVal[m_argProgIndex::pathBuild] = new (std::nothrow) char[strlen(defaultBuildPath) + 1];
 		strcpy_s(argVal[m_argProgIndex::pathBuild], strlen(defaultBuildPath) + 1, defaultBuildPath);
 	}
