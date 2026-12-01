@@ -1,0 +1,8 @@
+
+name = "helloWorld";
+version = "1.0.0";
+programType = "program";
+
+buildType = "debug";
+
+mainFilePath = "./src/main.mrn";
