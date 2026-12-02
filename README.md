@@ -3,6 +3,8 @@ Maren is a statically-typed, low-level programming language that compiles to C++
 
 The language aims to combine the speed and low-level control of C, the safety of Rust, and the explicit, predictable nature of Zig. At the same time, Maren features an extremely minimal core and a very small standard library.
 
+It is worth noting that the language is far from complete, and only about 00.00000001% of the project has been implemented so far.
+
 ## Why the name "Maren"?
 "Maren" (مرن) is an Arabic word meaning "flexible". The language is named so because it gives the programmer ultimate flexibility: its keywords and libraries are not overly specialized, allowing for the creation of advanced tools. It also offers the flexibility of transpiling to other languages and the ability to modify its own grammar.
 
@@ -20,4 +22,3 @@ Why not? There might be someone else who thinks the same way.
 
 ## Why does the compiler look poorly written?
 The current compiler was written very quickly as a rough prototype. I didn't aim for it to be perfect or even acceptable at this stage. My goal was to experiment with building a compiler without prior knowledge, as a learning step before formally studying compiler construction. Therefore, please do not judge the current code quality, and do not waste your time trying to optimize it right now, as it will be completely rewritten in the future.
-It is worth noting that the language is far from complete, and only about 00.00000001% of the project has been implemented so far.
