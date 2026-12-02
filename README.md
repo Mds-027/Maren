@@ -1,2 +1,19 @@
 # Maren
-Programming language — low-level. efficient. simple. safe.
+Maren is a statically-typed, low-level programming language that compiles to C++ (which in turn compiles to machine code).
+
+The language aims to combine the speed and low-level control of C, the safety of Rust, and the explicit, predictable nature of Zig. At the same time, Maren features an extremely minimal core and a very small standard library.
+
+## What is it for?
+Maren aims to be a productive language that is easy to learn and compose, without sacrificing deep control, performance, or safety.
+Furthermore, the project aims to build a compiler capable of transpiling to other languages and performing deep static analysis on Maren code to prevent problematic patterns, making the language reliable and safe for general-purpose use.
+
+## Why does it exist?
+Maren was created to solve a personal problem. In my view, C lacks automatic safety and leaves memory management entirely to the programmer, leading to critical errors. Conversely, Rust is highly safe by default, but my issue with it is not the strictness of its rules. Rather, it is its mental complexity and its heavy reliance on a vast ecosystem of high-level libraries and abstractions (such as traits and macros). Writing Rust often feels like interacting with a high-level language rather than a low-level one that directly touches the hardware.
+
+I wanted a language that sits in the middle: simple, not relying on specialized or complex tools, but rather general-purpose keywords and libraries. A language that gives you a true low-level feel and explicit control without sacrificing safety. Therefore, I don't mind if the language is disliked, if some people disagree with my philosophy, or even if it isn't popular or doesn't have a large user base.
+
+## Why publish a personal language?
+Why not? There might be someone else who thinks the same way.
+
+## Why does the compiler look poorly written?
+The current compiler was written very quickly as a rough prototype. I didn't aim for it to be perfect or even acceptable at this stage. My goal was to experiment with building a compiler without prior knowledge, as a learning step before formally studying compiler construction. Therefore, please do not judge the current code quality, and do not waste your time trying to optimize it right now, as it will be completely rewritten in the future.
